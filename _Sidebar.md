@@ -2,14 +2,12 @@
 - [[Project Vision and Scope]]
 - [[Presentation Slide]]
 
----
 
 ## 2. Requirements & Analysis
 - [[User Stories]]
 - [[Requirements]]
 - [[Use Cases]]
 
----
 
 ## 3. System & Software Design
 - [[Software Design]]
@@ -18,7 +16,6 @@
 - [[Mockup UI]]
 - [[Sequence Diagram]]
 
----
 
 ## 4. Development Standards & Guidelines
 - [[Coding Guidelines]]
